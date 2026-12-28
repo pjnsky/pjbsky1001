@@ -1,0 +1,15 @@
+.DS_Store
+
+# 비밀 정보
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_ed25519*
+id_rsa*
+.ssh_temp/
+credentials*.json
+
+# Claude Code 개인 설정
+.claude/settings.local.json
